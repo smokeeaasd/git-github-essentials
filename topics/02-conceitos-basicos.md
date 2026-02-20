@@ -48,6 +48,22 @@ git restore <arquivo>   # Remove arquivos da área de preparação
 git commit -m "Mensagem clara sobre a alteração"
 ```
 
+## 🔗 Entendendo o `origin` e o `git branch`
+
+Quando você clona um repositório remoto, o Git cria automaticamente um apelido chamado `origin`.
+Esse nome é apenas uma referência padrão para o repositório remoto de onde o projeto foi clonado.
+Você pode visualizar os repositórios remotos configurados com:
+
+```bash
+git remote -v
+```
+
+Se você criou o repositório localmente com `git init` e depois criou um repositório no GitHub, será necessário conectar os dois manualmente:
+
+```bash
+git remote add origin <url-do-repositorio>
+```
+
 ## 🚀 Enviando Alterações para o Remoto
 
 Depois de fazer commits, você pode enviar suas alterações para o repositório remoto com o push, garantindo que outros desenvolvedores tenham acesso ao seu trabalho:
